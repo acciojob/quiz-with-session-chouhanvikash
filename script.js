@@ -32,6 +32,8 @@ const questions = [
 
 // Display the quiz questions and choices
 function renderQuestions() {
+	const questionsElement = document.getElementById("questions"); // add this
+  const userAnswers = [];
   for (let i = 0; i < questions.length; i++) {
     const question = questions[i];
     const questionElement = document.createElement("div");
@@ -54,3 +56,8 @@ function renderQuestions() {
   }
 }
 renderQuestions();
+
+let qsdiv=document.getElementById("questions")
+alert(qsdiv.innerHTML);
+console.log(qsdiv.innerHTML);
+
